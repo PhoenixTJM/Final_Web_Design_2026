@@ -1,11 +1,12 @@
 
+/* Define color variables for the website */
 :root{
     --ink: #25231f;
     --muted: #716b61;
 
     --paper: #f7f3eb;
     --cream: #eee7d9;
-    
+    --dark-cream: #d7c7a7;
 
     --orange: #ee724e;
     --orange-light:  #f18c56;
@@ -19,6 +20,7 @@
     --line: rgba(37, 35, 31, .15);
 }
 
+/* styles for the site header */
 .site-header {
     display: flex;;
     justify-content: space-between;
@@ -66,6 +68,8 @@
     color: var(--blue);
 }
 
+
+/* styles for the site body */
 body {
     margin: 0;
     background-color: var(--cream);
@@ -99,10 +103,7 @@ body {
 }
 
 
-
-
-
-
+/* styles for the site footer */
 .site-footer {
     background-color: var(--paper);
     padding: 1rem;
@@ -111,6 +112,7 @@ body {
 }
 
 
+/* styles for the journal page */
 .col-6 {
     flex: 0 0 50%;
     max-width: 50%;
@@ -134,4 +136,80 @@ body {
 
 .day-link:hover img, .day-link:focus-visible img {
     transform: scale(1.03);
+}
+
+
+/* styles for the takeaways page */
+.intro-takeaways{
+    background-color: var(--dark-cream);
+}
+
+
+.intro-takeaways img{
+    display: block;
+    
+    object-position: top;
+}
+
+.takeaway-item {
+    padding: 3rem;
+    border: 1px solid black;
+    color: var(--ink);
+}
+
+.takeaway-item h2 {
+    color: var(--purple);
+    height: 50%;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+
+
+/* styles for the sources section of takeaways */
+.sources-section {
+  background-color: #2b2621;
+  color: #eee7d9;
+}
+
+.sources-title {
+  color: #f18c56;          /* light orange reads well on dark */
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.sources-list {
+  list-style: none;        /* removes the bullets */
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.sources-list a {
+  display: block;
+  padding: 1rem 1.25rem;
+  border: 1px solid rgba(238, 231, 217, 0.2);
+  border-radius: 0.5rem;
+  color: #eee7d9;
+  text-decoration: none;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.sources-list a:hover,
+.sources-list a:focus-visible {
+  border-color: #f18c56;
+  background-color: rgba(238, 231, 217, 0.05);
+}
+
+.source-name {
+  display: block;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.source-org {
+  display: block;
+  font-size: 0.9rem;
+  color: #b8ad9e;          /* muted beige for the smaller line */
 }
