@@ -11,10 +11,10 @@
 
     <link 
        href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" 
-       rel="stylesheet" href="styles/main.css"
-       integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" 
        crossorigin="anonymous"> <!-- link tags should go in the head-->
     
+   <link rel="stylesheet" href="styles/style.css"> <!-- link tags should go in the head-->
+   
    <style>
 
   :root {
@@ -27,13 +27,14 @@
 
 <header class="site-header">  
 
-    <a class = "site-logo" href="index.html">
-        <img src="images/vitamin_project_logo_transparent.png" alt="Vitamin Vanguard Logo">
+    <a href="index.html" class="site-logo">
+        <img src="images/vitamin_project_logo_transparent.png" alt="Vitamin Vanguard Logo" class="site-logo">
+        <span class="site-title">Vitamin Vanguard</span>
     </a>
     <nav class="site-nav" aria-label="Main Navigation">
-       <a href="index.html">Home</a>
-       <a href="pages/journal.html">Journal</a>
-       <a href="pages/takeaways.html">Takeaways</a>    
+       <a href="index.html" class="nav-home" aria-current="page">Home</a>
+       <a href="pages/journal.html" class="nav-journal">Journal</a>
+       <a href="pages/takeaways.html" class="nav-takeaways">Takeaways</a>    
     </nav>
 
 </header>

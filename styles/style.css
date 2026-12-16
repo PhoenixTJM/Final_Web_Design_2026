@@ -1,0 +1,69 @@
+
+:root{
+    --paper: #f7f3eb;
+    --cream: #eee7d9;
+    --muted: #716b61;
+
+    --orange: #ee724e;
+    --orange-light:  #f18c56;
+    --orange-red:    #f74d2f;
+
+    --magenta:       #ff00fc;
+    --purple:        #901cdd;
+    --blue:          #2a3bbe;
+    --lavender:      #8146c9;
+
+    --line: rgba(37, 35, 31, .15);
+}
+
+.site-header {
+    display: flex;;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    background-color: var(--paper);
+    border-bottom: 1px solid var(--line);
+}
+
+.site-logo {
+    width: 50px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    text-decoration: none;
+}
+
+.site-title {
+    font-size: 1.0rem;
+    font-weight: 700;
+    color: var(--muted);
+}
+
+.site-nav{
+    display: flex;
+    gap: 1.5rem;
+}
+
+.site-nav a {
+    text-decoration: none;
+    color: var(--muted);
+    font-weight: bold;
+}
+
+.nav-home:hover, .nav-home:focus-visible {
+    color: var(--magenta);
+}
+
+.nav-journal:hover, .nav-journal:focus-visible {
+    color: var(--purple);
+}
+
+.nav-takeaways:hover, .nav-takeaways:focus-visible {
+    color: var(--blue);
+}
+
+body {
+    margin: 0;
+    background-color: var(--cream);
+}
