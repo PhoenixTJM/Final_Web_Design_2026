@@ -1,8 +1,11 @@
 
 :root{
+    --ink: #25231f;
+    --muted: #716b61;
+
     --paper: #f7f3eb;
     --cream: #eee7d9;
-    --muted: #716b61;
+    
 
     --orange: #ee724e;
     --orange-light:  #f18c56;
@@ -105,4 +108,30 @@ body {
     padding: 1rem;
     text-align: center;
     border-top: 1px solid var(--line);
+}
+
+
+.col-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+    padding: 0.5rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.col-6 h2 {
+    color: var(--blue);
+}
+
+.day-description {
+    color: var(--ink);
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.day-link img {
+    transition: transform 0.2s ease;
+}
+
+.day-link:hover img, .day-link:focus-visible img {
+    transform: scale(1.03);
 }
