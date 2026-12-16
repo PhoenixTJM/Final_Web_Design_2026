@@ -66,4 +66,43 @@
 body {
     margin: 0;
     background-color: var(--cream);
+    overflow-x: hidden;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--orange);
+}
+
+
+.eybrow {
+    color: var(--muted);
+}
+
+
+.button {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background-color: var(--orange);
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover, .button:focus-visible {
+    background-color: var(--orange-red);
+}
+
+
+
+
+
+
+.site-footer {
+    background-color: var(--paper);
+    padding: 1rem;
+    text-align: center;
+    border-top: 1px solid var(--line);
 }

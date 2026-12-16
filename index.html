@@ -9,9 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&display=swap" rel="stylesheet">
 
-    <link 
-       href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" 
-       crossorigin="anonymous"> <!-- link tags should go in the head-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
     
    <link rel="stylesheet" href="styles/style.css"> <!-- link tags should go in the head-->
    
@@ -39,24 +37,34 @@
         <a href="pages/journal.html" class="nav-journal">Journal</a>
         <a href="pages/takeaways.html" class="nav-takeaways">Takeaways</a>    
         </nav>
-
+        
     </header>
 
 
     <main id="main">
         <section class="hero container py-5">
 
-            <div class="col-12 col-md-6 hero-content">
-                <p class="eyebrow">Health is Wealth</p>
-                <h1 class="hero-title">Vitamin Vanguard</h1>
-                <p class="hero-subtitle">A Journey Through the World of Vitamins</p>
-                <p class="hero-description">Explore the fascinating world of vitamins and their impact on health and wellness. Join us as we delve into the science, benefits, and myths surrounding these essential nutrients.</p>
-                <a class="button" href="pages/journal.html">Follow our Journey</a>
-            </div>
+            <div class="row align-items-center g-5"> <!-- row makes a row of columns. align-items-center centers the content vertically. g-5 adds spacing between the columns-->
+                <div class="col-12 col-md-6 hero-content">
+                    <p class="eyebrow">Health is Wealth</p>
+                    <h1 class="hero-title">Vitamin Vanguard</h1>
+                    <p class="hero-subtitle">A Journey Through the World of Vitamins</p>
+                    <p class="hero-description">Explore the fascinating world of vitamins and their impact on health and wellness. Join us as we delve into the science, benefits, and myths surrounding these essential nutrients.</p>
+                    <a class="button" href="pages/journal.html">Follow our Journey</a>
+                </div>
 
-            <div class="col-12 col-md-6 hero-image">
-                <img src="images/her0.jpg
+                <div class="col-12 col-md-6 hero-image"> <!-- col-12 makes the image take all "12 columns" for small screens. col-md-6 makes the image take 6 columns on medium screens and larger -->
+                    <figure class="hero-photo-frame">
+                        <img src="images/hero.jpg" alt="Me and my partner with vitamins" class="img-fluid" > <!-- img fluid makes the image fit it's container-->
+                    </figure>
+                </div>
+            </div>
         </section>
     </main>
+
+    <footer class="site-footer">
+        <p> take care of your health!</p>
+        <small>&copy; 2024 Vitamin Vanguard. All rights reserved.</small>
+    </footer>
 </body>
 </html>
