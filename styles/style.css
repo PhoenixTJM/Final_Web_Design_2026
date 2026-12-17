@@ -235,3 +235,9 @@ body {
   font-size: 0.9rem;
   color: #b8ad9e;          /* muted beige for the smaller line */
 }
+
+#big-image{
+    padding: 1rem;
+    border: 1px solid var(--line);
+    background-color: var(--dark-cream);
+}
